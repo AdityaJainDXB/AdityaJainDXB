@@ -33,20 +33,24 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
 - 🏆 **Hackathon Winner**
 - ⚡ Fun fact: I like making the Mac notch actually useful
 
-![Hackathon Winner](https://img.shields.io/badge/🏆_Hackathon-Winner-FFD700?style=for-the-badge&labelColor=222)
-![Tech](https://img.shields.io/badge/%23Tech-0A84FF?style=for-the-badge)
-![Engineering](https://img.shields.io/badge/%23Engineering-8957e5?style=for-the-badge)
-![F1](https://img.shields.io/badge/%23F1-E10600?style=for-the-badge&logo=formula1&logoColor=white)
-![AI](https://img.shields.io/badge/%23AI-00D4FF?style=for-the-badge)
-![Apple](https://img.shields.io/badge/%23Apple-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Developer](https://img.shields.io/badge/%23Developer-2ea043?style=for-the-badge&logo=github&logoColor=white)
-![macOS](https://img.shields.io/badge/%23macOS-1d1d1f?style=for-the-badge&logo=macos&logoColor=white)
-![iOS](https://img.shields.io/badge/%23iOS-0A84FF?style=for-the-badge&logo=ios&logoColor=white)
-![Open Source](https://img.shields.io/badge/%23OpenSource-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
-![Startups](https://img.shields.io/badge/%23Startups-ff6b35?style=for-the-badge)
-![Product](https://img.shields.io/badge/%23ProductDesign-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Motorsport](https://img.shields.io/badge/%23Motorsport-E10600?style=for-the-badge)
-![Building](https://img.shields.io/badge/Locked_In-⚛️-00D4FF?style=for-the-badge&labelColor=222)
+<div align="center">
+
+![Hackathon Winner](https://img.shields.io/badge/🏆_Hackathon-Winner-FFD700?style=flat-square&labelColor=222)
+![Tech](https://img.shields.io/badge/%23Tech-0A84FF?style=flat-square)
+![Engineering](https://img.shields.io/badge/%23Engineering-8957e5?style=flat-square)
+![F1](https://img.shields.io/badge/%23F1-E10600?style=flat-square&logo=formula1&logoColor=white)
+![AI](https://img.shields.io/badge/%23AI-00D4FF?style=flat-square)
+![Apple](https://img.shields.io/badge/%23Apple-000000?style=flat-square&logo=apple&logoColor=white)
+![Developer](https://img.shields.io/badge/%23Developer-2ea043?style=flat-square&logo=github&logoColor=white)
+![macOS](https://img.shields.io/badge/%23macOS-1d1d1f?style=flat-square&logo=macos&logoColor=white)
+![iOS](https://img.shields.io/badge/%23iOS-0A84FF?style=flat-square&logo=ios&logoColor=white)
+![Open Source](https://img.shields.io/badge/%23OpenSource-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white)
+![Startups](https://img.shields.io/badge/%23Startups-ff6b35?style=flat-square)
+![Product](https://img.shields.io/badge/%23ProductDesign-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Motorsport](https://img.shields.io/badge/%23Motorsport-E10600?style=flat-square)
+![Building](https://img.shields.io/badge/Locked_In-⚛️-00D4FF?style=flat-square&labelColor=222)
+
+</div>
 
 ---
 
@@ -79,6 +83,11 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&repos=adityajaindxb%2FNotchApples%2Cadityajaindxb%2FNexus%2Cadityajaindxb%2FAthenaeum%2Cadityajaindxb%2FToken-Trail&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&repos=adityajaindxb%2FNotchApples%2Cadityajaindxb%2FNexus%2Cadityajaindxb%2FAthenaeum%2Cadityajaindxb%2FToken-Trail&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
+</picture>
+
 | Project | What it does | Stack |
 |---|---|---|
 | [**NotchApples**](https://github.com/AdityaJainDXB/NotchApples) | Turns the notch into a Dynamic Island-style hub: AI, now playing, clipboard, file shelf, AirDrop, live sports scores | Swift |
@@ -100,7 +109,7 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
   <img src="https://www.gitskins.com/api/section/stats?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="GitHub proof metrics" />
 </picture>
 
-<img src="https://streak-stats.demolab.com?user=AdityaJainDXB&theme=tokyonight&hide_border=true&background=0d1117" />
+<img src="https://streak-stats.demolab.com?user=AdityaJainDXB&theme=tokyonight&hide_border=true&background=0d1117" width="100%" />
 
 ### 🔥 Consistency
 
