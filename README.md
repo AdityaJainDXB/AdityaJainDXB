@@ -109,7 +109,7 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
   <img src="https://www.gitskins.com/api/section/stats?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="GitHub proof metrics" />
 </picture>
 
-<img src="https://streak-stats.demolab.com?user=AdityaJainDXB&theme=tokyonight&hide_border=true&background=0d1117" width="100%" />
+<img src="https://streak-stats.demolab.com?user=AdityaJainDXB&theme=tokyonight&hide_border=true&background=0d1117" width="600" />
 
 ### 🔥 Consistency
 
