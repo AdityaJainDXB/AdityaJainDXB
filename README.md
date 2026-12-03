@@ -11,6 +11,18 @@
 
 ---
 
+## 🎯 At a Glance
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend / full-stack engineer<br/>Swift · JavaScript · TypeScript</p></td>
+<td width="33%" valign="top"><h3>Based in</h3><p>📍 Dubai<br/>Leader of <a href="https://github.com/Innovate-DIAB">@Innovate-DIAB</a></p></td>
+<td width="33%" valign="top"><h3>Status</h3><p>● Building and sharing work in public</p></td>
+</tr>
+</table>
+
+---
+
 ## 👋 About Me
 
 Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I focus on **macOS/iOS software** and **AI-powered tools** that run locally and feel native.
@@ -45,10 +57,19 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Aditya Jain technology stack" />
+</picture>
 
 </div>
 
@@ -74,8 +95,19 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="GitHub proof metrics" />
+</picture>
 
 <img src="https://streak-stats.demolab.com?user=AdityaJainDXB&theme=tokyonight&hide_border=true&background=0d1117" />
+
+### 🔥 Consistency
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=adityajaindxb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F316923313%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Contribution activity" />
+</picture>
 
 </div>
 
@@ -101,6 +133,10 @@ Hey, I'm **Aditya**: a builder who loves turning ideas into polished apps. I foc
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityajain1225@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/adityajaindxb)
 
+**Open to thoughtful teams, ambitious products, and useful engineering work.**
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
 
 </div>
+
+<p align="center"><sub>Stats sections by <a href="https://www.gitskins.com">GitSkins</a></sub></p>
