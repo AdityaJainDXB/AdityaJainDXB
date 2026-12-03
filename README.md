@@ -13,13 +13,7 @@
 
 ## 🎯 At a Glance
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend / full-stack engineer<br/>Swift · JavaScript · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Based in</h3><p>📍 Dubai<br/>Leader of <a href="https://github.com/Innovate-DIAB">@Innovate-DIAB</a></p></td>
-<td width="33%" valign="top"><h3>Status</h3><p>● Building and sharing work in public</p></td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/Innovate-DIAB"><img src="assets/glance.svg" width="100%" alt="Role: full-stack engineer · Based in Dubai, leader of @Innovate-DIAB · Building in public" /></a></p>
 
 ---
 
